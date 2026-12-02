@@ -9,6 +9,8 @@ website:
   repo-branch: main
   repo-actions: [edit, issue]
   sidebar:
+    logo: "illinois-revealjs-animated-logo.svg"
+    logo-alt: "A hexagon logo for the illinois-revealjs extension."
     style: "floating"
     search: true
     tools:
